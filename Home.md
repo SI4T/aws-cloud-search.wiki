@@ -1,1 +1,1 @@
-Welcome to the aws-cloud-search wiki!
+* [SI4T / Amazon CloudSearch Configuration 101](https://github.com/SI4T/aws-cloud-search/wiki/SI4T-Amazon-CloudSearch-Configuration-101)
